@@ -1,0 +1,6 @@
+{
+  "name": "Zyro Store",
+  "description": "Витрина цифровых лицензионных ключей с оплатой в рублях (₽) и долларах ($).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
